@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75'>🌐</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Project Navigation -->
+    <nav class="project-nav">
+        <div class="project-nav-container">
+            <a href="../index.html" class="project-nav-link">← Back to Hub</a>
+            <div class="project-nav-links">
+                <a href="../WebDev-L1-LandingPage/index.html" class="project-nav-link">Landing Page</a>
+                <a href="../WebDev-L1-PersonalPortfolio/index.html" class="project-nav-link">Portfolio</a>
+                <a href="../WebDev-L1-TemperatureConverter/index.html" class="project-nav-link active">Temperature Converter</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="converter-card">
+            <div class="card-header">
+                <h1>Temperature Converter</h1>
+                <p class="subtitle">Convert between Celsius, Fahrenheit, and Kelvin</p>
+            </div>
+            
+            <div class="converter-form">
+                <div class="input-group">
+                    <label for="temperature">Temperature Value</label>
+                    <input type="number" id="temperature" placeholder="Enter temperature" step="any">
+                    <span class="error-message" id="tempError">Please enter a valid number</span>
+                </div>
+                
+                <div class="units-container">
+                    <div class="unit-group">
+                        <label for="fromUnit">From</label>
+                        <select id="fromUnit">
+                            <option value="celsius">Celsius (°C)</option>
+                            <option value="fahrenheit">Fahrenheit (°F)</option>
+                            <option value="kelvin">Kelvin (K)</option>
+                        </select>
+                    </div>
+                    
+                    <button type="button" class="swap-button" id="swapBtn" title="Swap units" aria-label="Swap units">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 16V4M7 4L3 8M7 4L11 8M17 8V20M17 20L21 16M17 20L13 16"/>
+                        </svg>
+                    </button>
+                    
+                    <div class="unit-group">
+                        <label for="toUnit">To</label>
+                        <select id="toUnit">
+                            <option value="fahrenheit">Fahrenheit (°F)</option>
+                            <option value="celsius">Celsius (°C)</option>
+                            <option value="kelvin">Kelvin (K)</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <button type="button" class="convert-btn" id="convertBtn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                        <polyline points="9 11 12 14 22 4"/>
+                    </svg>
+                    Convert
+                </button>
+            </div>
+            
+            <div class="result-container" id="resultContainer">
+                <div class="result-label">Result:</div>
+                <div class="result-value" id="resultValue">--</div>
+            </div>
+            
+            <div class="formula-section">
+                <h3>Conversion Formulas</h3>
+                <div class="formula-list">
+                    <div class="formula-item">
+                        <span class="formula-name">Celsius to Fahrenheit:</span>
+                        <span class="formula-equation">(°C × 9/5) + 32 = °F</span>
+                    </div>
+                    <div class="formula-item">
+                        <span class="formula-name">Fahrenheit to Celsius:</span>
+                        <span class="formula-equation">(°F − 32) × 5/9 = °C</span>
+                    </div>
+                    <div class="formula-item">
+                        <span class="formula-name">Celsius to Kelvin:</span>
+                        <span class="formula-equation">°C + 273.15 = K</span>
+                    </div>
+                    <div class="formula-item">
+                        <span class="formula-name">Kelvin to Celsius:</span>
+                        <span class="formula-equation">K − 273.15 = °C</span>
+                    </div>
+                    <div class="formula-item">
+                        <span class="formula-name">Fahrenheit to Kelvin:</span>
+                        <span class="formula-equation">(°F − 32) × 5/9 + 273.15 = K</span>
+                    </div>
+                    <div class="formula-item">
+                        <span class="formula-name">Kelvin to Fahrenheit:</span>
+                        <span class="formula-equation">(K − 273.15) × 9/5 + 32 = °F</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

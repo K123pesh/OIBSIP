@@ -1,0 +1,17 @@
+{
+  "name": "oibsip-webdev-level-1",
+  "version": "1.0.0",
+  "description": "Oasis Infobyte Level 1 Web Development Projects Hub",
+  "scripts": {
+    "dev": "node copy_images.js && npx http-server -p 8080 -a 127.0.0.1 -o"
+  },
+  "keywords": [
+    "oibsip",
+    "webdev",
+    "landing-page",
+    "portfolio",
+    "converter"
+  ],
+  "author": "",
+  "license": "ISC"
+}
